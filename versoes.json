@@ -1,5 +1,35 @@
 {
   "formato": 1,
   "plugin": "iko_marcenaria",
-  "versoes": []
+  "versoes": [
+    {
+      "versao": "0.416.1",
+      "data": "2026-12-01",
+      "arquivo": "pacotes/clique-e-corte-0.416.1.rbz",
+      "tamanho": 8099033,
+      "sha256": "fa84dcccb5255c0a7120ecea8f876a5859ce0fc7b86e8be06227a3911b61b127",
+      "sketchup_minimo": 21,
+      "importante": false,
+      "novidades": {
+        "pt": [
+          "Plano de corte: as peças em L recebem outras peças no recorte (menos chapas).",
+          "Orçamento: preço justo para móveis pequenos e a opção Sem instalação.",
+          "Portas: a seção Portas também no módulo só de gavetas.",
+          "O aéreo de canto com LED não muda mais de altura ao trocar as prateleiras."
+        ],
+        "en": [
+          "Cutting plan: L-shaped parts take other parts in their cutout (fewer sheets).",
+          "Quote: fair price for small furniture and the No installation option.",
+          "Doors: the Doors section also on drawer-only cabinets.",
+          "The corner wall cabinet with LED no longer changes height when you change the shelves."
+        ],
+        "es": [
+          "Plan de corte: las piezas en L reciben otras piezas en el recorte (menos tableros).",
+          "Presupuesto: precio justo para muebles pequeños y la opción Sin instalación.",
+          "Puertas: la sección Puertas también en el módulo solo de cajones.",
+          "El módulo alto de esquina con LED ya no cambia de altura al cambiar los estantes."
+        ]
+      }
+    }
+  ]
 }
