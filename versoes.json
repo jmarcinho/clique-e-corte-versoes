@@ -3,6 +3,35 @@
   "plugin": "iko_marcenaria",
   "versoes": [
     {
+      "versao": "0.429.1",
+      "data": "2026-12-02",
+      "arquivo": "pacotes/clique-e-corte-0.429.1.rbz",
+      "tamanho": 8507083,
+      "sha256": "4a8aa7c4c07f1b729f29cb2da27906bc9374dbfd657c2a8a025788f61bb8a32e",
+      "sketchup_minimo": 21,
+      "importante": false,
+      "novidades": {
+        "pt": [
+          "Varinha mágica: a cozinha completa, com portas e prateleiras, a pia no esgoto, o cooktop no gás, a geladeira e a torre quente.",
+          "Varinha mágica também na área de serviço e no banheiro, seguindo os padrões da sua empresa.",
+          "Orçamento: a proposta para o cliente, pronta para imprimir, com a logo da sua empresa.",
+          "Cantos: o módulo de canto entra fora do canto, o aéreo de canto vem com portas e a Medida rápida funciona nos dois lados."
+        ],
+        "en": [
+          "Magic wand: the complete kitchen, with doors and shelves, the sink at the drain, the cooktop at the gas, the refrigerator and the oven tower.",
+          "Magic wand also in the laundry room and the bathroom, following your company defaults.",
+          "Quote: the proposal for the client, ready to print, with your company's logo.",
+          "Corners: the corner cabinet goes outside a corner, the corner wall cabinet comes with doors and Quick size works on both sides."
+        ],
+        "es": [
+          "Varita mágica: la cocina completa, con puertas y estantes, el fregadero en el desagüe, la placa de cocción en el gas, el refrigerador y la columna de horno.",
+          "Varita mágica también en el lavadero y en el baño, siguiendo los valores de su empresa.",
+          "Presupuesto: la propuesta para el cliente, lista para imprimir, con el logo de su empresa.",
+          "Esquinas: el módulo de esquina entra fuera de la esquina, el módulo alto de esquina viene con puertas y la Medida rápida funciona en los dos lados."
+        ]
+      }
+    },
+    {
       "versao": "0.416.1",
       "data": "2026-12-01",
       "arquivo": "pacotes/clique-e-corte-0.416.1.rbz",
