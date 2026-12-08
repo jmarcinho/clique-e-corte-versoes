@@ -3,6 +3,35 @@
   "plugin": "iko_marcenaria",
   "versoes": [
     {
+      "versao": "0.505.0",
+      "data": "2026-12-08",
+      "arquivo": "pacotes/clique-e-corte-0.505.0.rbz",
+      "tamanho": 10295389,
+      "sha256": "19a42c3ebd6dc32e5ddebc1fa5daa5173c6180b86d8b7433e674bb0fb78ff074",
+      "sketchup_minimo": 21,
+      "importante": false,
+      "novidades": {
+        "pt": [
+          "Torre quente pelos aparelhos: os nichos na medida de cada um, o forno desenhado e a torre que se move inteira.",
+          "Frentes novas: porta de correr, porta basculante com pistão a gás, porta-temperos, mini despensa e gavetas internas.",
+          "Orçamento: o desconto com a senha do gestor, a tela para mostrar ao cliente e o contrato pronto para imprimir.",
+          "Para a obra: a folha de cada parede para imprimir, com as medidas e os pontos, e a conferência das peças pelo QR das etiquetas."
+        ],
+        "en": [
+          "Oven tower from the appliances: the niches sized to each one, the oven drawn and the tower that moves as a whole.",
+          "New fronts: sliding doors, lift-up door with gas strut, spice pull-out, mini pantry and inner drawers.",
+          "Quote: the discount with the manager password, the screen to show to the client and the contract ready to print.",
+          "For the site: a sheet for each wall, ready to print, with the measurements and the utility points, and the parts check by the QR on the labels."
+        ],
+        "es": [
+          "Columna de horno por los aparatos: los nichos a la medida de cada uno, el horno dibujado y la columna que se mueve entera.",
+          "Frentes nuevos: puertas correderas, puerta basculante con pistón a gas, especiero, mini despensa y cajones interiores.",
+          "Presupuesto: el descuento con la contraseña del gerente, la pantalla para mostrar al cliente y el contrato listo para imprimir.",
+          "Para la obra: la hoja de cada pared, lista para imprimir, con las medidas y los puntos, y la verificación de piezas por el QR de las etiquetas."
+        ]
+      }
+    },
+    {
       "versao": "0.429.1",
       "data": "2026-12-02",
       "arquivo": "pacotes/clique-e-corte-0.429.1.rbz",
