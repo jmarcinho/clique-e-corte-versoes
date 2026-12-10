@@ -3,6 +3,35 @@
   "plugin": "iko_marcenaria",
   "versoes": [
     {
+      "versao": "0.519.1",
+      "data": "2026-12-10",
+      "arquivo": "pacotes/clique-e-corte-0.519.1.rbz",
+      "tamanho": 10881539,
+      "sha256": "0c1d8c44f920cfd6f22399703b59003a3a864ee5ca15e23740442af5db9db84d",
+      "sketchup_minimo": 21,
+      "importante": false,
+      "novidades": {
+        "pt": [
+          "Pranchas em PDF, com o carimbo da sua empresa: as da obra (a planta, as paredes e a bancada para o marmorista) e as do cliente (o ambiente em 3D e as cores).",
+          "Montar na obra: bipe a etiqueta e o celular mostra onde vai a peça, com as ferragens e as medidas da instalação do módulo.",
+          "Conferência de peças: o módulo que sai montado da fábrica conta numa bipada só, e a carga pode sair dividida.",
+          "O móvel aberto já entra na cor das frentes, e a varinha mágica evita a junção de dois módulos embaixo do cooktop."
+        ],
+        "en": [
+          "PDF drawings with your company's title block: for the site (floor plan, walls and the countertop for the stonemason) and for the client (the room in 3D and the colors).",
+          "Assemble on site: scan the label and the phone shows where the part goes, with the hardware and the installation measurements of the cabinet.",
+          "Parts check: the cabinet that leaves the workshop assembled counts in a single scan, and the load can be split.",
+          "Open cabinets now come in the color of the fronts, and the magic wand avoids a joint between two cabinets under the cooktop."
+        ],
+        "es": [
+          "Planos en PDF, con el rótulo de su empresa: los de la obra (la planta, las paredes y la encimera para el marmolista) y los del cliente (el ambiente en 3D y los colores).",
+          "Armar en la obra: lea la etiqueta y el celular muestra dónde va la pieza, con los herrajes y las medidas de la instalación del módulo.",
+          "Verificación de piezas: el módulo que sale armado del taller cuenta con una sola lectura, y la carga puede salir dividida.",
+          "El mueble abierto ya entra en el color de los frentes, y la varita mágica evita la unión de dos módulos debajo de la placa de cocción."
+        ]
+      }
+    },
+    {
       "versao": "0.505.0",
       "data": "2026-12-08",
       "arquivo": "pacotes/clique-e-corte-0.505.0.rbz",
