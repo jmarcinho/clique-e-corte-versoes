@@ -3,6 +3,40 @@
   "plugin": "iko_marcenaria",
   "versoes": [
     {
+      "versao": "0.534.0",
+      "data": "2026-12-11",
+      "arquivo": "pacotes/clique-e-corte-0.534.0.rbz",
+      "tamanho": 11865801,
+      "sha256": "95711b83e924a5e2776830a44f19406fa97b38bf7fac0ea6f738c60f15b3ce29",
+      "sketchup_minimo": 21,
+      "importante": true,
+      "novidades": {
+        "pt": [
+          "Trocar por: um clique troca o módulo por porta, gavetas, porta-temperos ou mini despensa, no mesmo lugar e já na medida.",
+          "Canto cego: um jeito novo de fazer o canto, que a varinha mágica também usa onde o Canto em L não cabe.",
+          "Plano de corte: arraste e gire as peças na chapa, e a etiqueta mostra o lugar da peça nela.",
+          "Abrir portas e gavetas: um clique no modelo abre e fecha, para mostrar o móvel ao cliente."
+        ],
+        "en": [
+          "Swap for: one click swaps the cabinet for a door, drawers, a spice pull-out or a mini pantry, in the same place and already the right size.",
+          "Blind corner: a new way to build the corner, which the magic wand also uses where the L corner does not fit.",
+          "Cutting plan: drag and rotate the parts on the sheet, and the label shows where the part is on it.",
+          "Open doors and drawers: one click on the model opens and closes them, to show the furniture to the client."
+        ],
+        "es": [
+          "Cambiar por: un clic cambia el módulo por puerta, cajones, especiero o mini despensa, en el mismo lugar y ya a medida.",
+          "Esquina ciega: una nueva forma de hacer la esquina, que la varita mágica también usa donde la Esquina en L no cabe.",
+          "Plan de corte: arrastre y gire las piezas en el tablero, y la etiqueta muestra el lugar de la pieza en él.",
+          "Abrir puertas y cajones: un clic en el modelo los abre y los cierra, para mostrar el mueble al cliente."
+        ]
+      },
+      "motivo": {
+        "pt": "Corrige um erro que, em alguns casos, fechava o SketchUp ao usar o Ctrl+Z.",
+        "en": "Fixes a bug that, in some cases, closed SketchUp when using Ctrl+Z.",
+        "es": "Corrige un error que, en algunos casos, cerraba SketchUp al usar Ctrl+Z."
+      }
+    },
+    {
       "versao": "0.519.1",
       "data": "2026-12-10",
       "arquivo": "pacotes/clique-e-corte-0.519.1.rbz",
